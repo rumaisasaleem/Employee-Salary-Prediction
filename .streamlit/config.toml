@@ -1,0 +1,76 @@
+[theme]
+base = "dark"
+primaryColor = "#D5B16F"
+backgroundColor = "#111923"
+secondaryBackgroundColor = "#1B2734"
+textColor = "#F6F1E7"
+linkColor = "#E7CA8D"
+borderColor = "#344454"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "6px"
+font = "sans serif"
+headingFont = "serif"
+baseFontSize = 15
+paddingTop = "1.5rem"
+paddingBottom = "3rem"
+
+chartCategoricalColors = [
+  "#D5B16F",
+  "#79A8D2",
+  "#9EB58A",
+  "#D88B72",
+  "#B49BC7",
+  "#68B6AE",
+  "#E2C485",
+  "#AAB4C0",
+]
+
+[theme.dark]
+primaryColor = "#D5B16F"
+backgroundColor = "#111923"
+secondaryBackgroundColor = "#1B2734"
+textColor = "#F6F1E7"
+linkColor = "#E7CA8D"
+borderColor = "#344454"
+chartCategoricalColors = [
+  "#D5B16F",
+  "#79A8D2",
+  "#9EB58A",
+  "#D88B72",
+  "#B49BC7",
+  "#68B6AE",
+  "#E2C485",
+  "#AAB4C0",
+]
+
+[theme.light]
+primaryColor = "#896322"
+backgroundColor = "#F5F1E8"
+secondaryBackgroundColor = "#FFFDFA"
+textColor = "#202833"
+linkColor = "#76531D"
+borderColor = "#DDD2BF"
+chartCategoricalColors = [
+  "#896322",
+  "#356A9A",
+  "#55764F",
+  "#A4563B",
+  "#75558A",
+  "#2F7774",
+  "#B07B3D",
+  "#596777",
+]
+
+[theme.dark.sidebar]
+backgroundColor = "#101821"
+secondaryBackgroundColor = "#1B2734"
+textColor = "#F6F1E7"
+borderColor = "#344454"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFDFA"
+secondaryBackgroundColor = "#EBE4D8"
+textColor = "#202833"
+borderColor = "#DDD2BF"
